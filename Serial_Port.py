@@ -75,6 +75,8 @@ def desconectar():
 frame_puertos = ttk.LabelFrame(root, text="Puerto Serial")
 frame_puertos.pack(fill="x", padx=(5,5), pady=(5, 5))
 
+# ======================================================================================== Control
+
 combo_puertos = ttk.Combobox(frame_puertos, state="readonly", width=25)
 combo_puertos.pack(side="left", padx=4, pady=4)
 
