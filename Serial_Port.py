@@ -1,6 +1,6 @@
 # Conección serial
 
-import tkinter as tk
+from tkinter import ttk, messagebox, filedialog
 import threading
 import serial
 import serial.tools.list_ports
